@@ -1,6 +1,4 @@
-# fewlines - framework
-
-### Database usage
+### Database initialization
 ```php
 /** Takes the database settings from the xml config */
 $db = new \Fewlines\Component\Database\Database;
