@@ -35,7 +35,7 @@ If you see this, you are ready to **create your project**.
 First, you have to create an empty folder. This will be your project folder.
 To tell the framework which directories to use we need to set some environment variables first, which are constant.
 
-**Here is a list of all directory variables:**
+**Here is a list of all directory constants:**
 
 ```
 ROOT_DIR 
@@ -75,7 +75,7 @@ LOCALE_PATH
  -> The location of all translation files
 ```
 
-**Here is a list of all configvariables:**
+**Here is a list of all config constants:**
 
 ```
 LAYOUT_FILETYPE
